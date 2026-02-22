@@ -1,0 +1,40 @@
+[
+  {
+    "csfd_id": 9499,
+    "title": "Avatar",
+    "title_ascii": "avatar",
+    "orig_title": "Avatar",
+    "type": "movie",
+    "year": 2009,
+    "genres": ["sci-fi", "dobrodružný", "akčný"],
+    "countries": ["USA"],
+    "language_audio": ["en", "cz"],
+    "language_subs": ["cz", "sk", "en"],
+    "poster_url": "https://image.csfd.cz/files/images/film/posters/000/094/9499.jpg",
+    "rating_csfd": 82,
+    "imdb_id": "tt0499549",
+    "tmdb_id": 19995,
+    "runtime": 162,
+    "plot": "Jake Sully je vyslaný na planétu Pandora...",
+    "last_update": "2026-02-20"
+  },
+  {
+    "csfd_id": 12034,
+    "title": "A-Team",
+    "title_ascii": "a-team",
+    "orig_title": "The A-Team",
+    "type": "movie",
+    "year": 2010,
+    "genres": ["akčný", "thriller"],
+    "countries": ["USA"],
+    "language_audio": ["en", "cz"],
+    "language_subs": ["cz"],
+    "poster_url": "https://image.csfd.cz/files/images/film/posters/000/120/12034.jpg",
+    "rating_csfd": 68,
+    "imdb_id": "tt0429493",
+    "tmdb_id": 33153,
+    "runtime": 117,
+    "plot": "Špeciálna vojenská jednotka sa pokúša očistiť svoje meno...",
+    "last_update": "2026-02-20"
+  }
+]
